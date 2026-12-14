@@ -49,6 +49,10 @@ This is a promising conditional architecture, not a proved complexity improvemen
 
 This repository describes an algebraic research mechanism and finite toy validation only.
 
+## Collaboration
+
+Agent-facing instructions are in `AGENTS.md`. The central machine-readable task map, benchmark pipeline, and cross-repository index are at [prime-factorization-experiment](https://github.com/Thpow/prime-factorization-experiment). Contributions should be exact, reproducible, and explicit about what is not proved.
+
 ## Keywords
 
 number theory, integer factorization, number field sieve, algebraic number theory, lattice methods, quadratic forms
